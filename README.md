@@ -32,10 +32,3 @@ Tarefa/Exercicio 4
 
 Tarefa/Exercicio 5
 ##
-
-
-##
-
-Note que os endereços das imagens de exemplo, são os endereços gerados pelo nosso gerador de carteiras, constatando assim, a eficiência da nossa ferramenta elaborada ! 
-
-

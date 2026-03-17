@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Atividade 1"/>
+        <attribute name="authors" value="I1D35"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-03-17 02:03:12 "/>
+        <attribute name="created" value="STFEMzU7RUNGUDUwN04xMjYzNTk4OzIwMjYtMDMtMTc7IjAxOjM2OjQ3ICI7MjM4MQ=="/>
+        <attribute name="edited" value="STFEMzU7RUNGUDUwN04xMjYzNTk4OzIwMjYtMDMtMTc7IjAyOjAzOjEyICI7MTsyNDc2"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Catarine" type="String" array="False" size=""/>
+            <input variable="Catarine"/>
+            <output expression="&quot;Ola,&quot; &amp; Catarine &amp; &quot;!&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
